@@ -1,3 +1,9 @@
+**Share Point INFO of the project **
+**Code path** : https://cognizantonline.sharepoint.com/sites/Vibe_Cursorsite_Code/UserID/Forms/AllItems.aspx?id=%2Fsites%2FVibe%5FCursorsite%5FCode%2FUserID%2F800493%2Fblutask%20clone&viewid=9ba56fcb%2Dcbf7%2D4cff%2Da310%2D59dceab8fcb7&FolderCTID=0x01200050F036572B99F04E8C4F6E94E275949F
+
+**Video path** : https://cognizantonline.sharepoint.com/sites/Vibe_Cursorsite2_Video/UserID/Forms/AllItems.aspx?FolderCTID=0x0120001B86A3ED76750B4E8A07518352914B28&id=%2Fsites%2FVibe%5FCursorsite2%5FVideo%2FUserID%2F800493
+
+
 # Blutask - Cognizant Job Portal
 
 A React-based web application that allows Cognizant employees to browse and apply for internal job opportunities during their bench period. The portal also includes a Project Manager interface for posting jobs and reviewing applications.
